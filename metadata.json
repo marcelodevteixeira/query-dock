@@ -1,0 +1,5 @@
+{
+  "name": "Query Dock - SQL Management Studio Simulator",
+  "description": "Simulador de alta fidelidade do SQL Management Studio desenvolvido por Marcelo Teixeira. Possui motor T-SQL, IntelliSense e Object Explorer.",
+  "requestFramePermissions": []
+}
